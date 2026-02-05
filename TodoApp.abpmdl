@@ -1,0 +1,56 @@
+{
+  "template": "app-nolayers",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/29/2026 05:37:26 +00:00"
+    }
+  },
+  "packages": {
+    "TodoApp.Blazor": {
+      "path": "TodoApp.Blazor/TodoApp.Blazor.abppkg"
+    },
+    "TodoApp.Host": {
+      "path": "TodoApp.Host/TodoApp.Host.abppkg"
+    },
+    "TodoApp.Contracts": {
+      "path": "TodoApp.Contracts/TodoApp.Contracts.abppkg"
+    }
+  }
+}

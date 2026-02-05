@@ -1,0 +1,9 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+
+    <Project Path="TodoApp.Contracts/TodoApp.Contracts.csproj" />
+    <Project Path="TodoApp.Blazor/TodoApp.Blazor.csproj" />
+    <Project Path="TodoApp.Host/TodoApp.Host.csproj" />
+</Solution>
